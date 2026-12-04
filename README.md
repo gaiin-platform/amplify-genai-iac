@@ -157,9 +157,13 @@ To destroy the resources created by these modules, run:
 terraform destroy
 ```
 
-## Contributing
+## Contributing and Support
 
-If you wish to contribute to this project, please open an issue or submit a pull request.
+- **Questions and ideas:** use the [org Discussions](https://github.com/orgs/gaiin-platform/discussions) (see [where to post what](https://github.com/orgs/gaiin-platform/discussions/41)).
+- **Bugs and concrete requests for the infrastructure code:** open an [issue](https://github.com/gaiin-platform/amplify-genai-iac/issues) in this repository.
+- **Contributing code:** read the [contributing guide](https://github.com/gaiin-platform/.github/blob/main/CONTRIBUTING.md). In this repository, pull requests target `main`. Run `terraform fmt -recursive` and `terraform validate` first, and never commit `*.tfvars` or state files.
+- **Security vulnerabilities:** do not post publicly; see the [security policy](https://github.com/gaiin-platform/.github/blob/main/SECURITY.md).
+- **Anything else:** email amplify@vanderbilt.edu.
 
 ## License
 
